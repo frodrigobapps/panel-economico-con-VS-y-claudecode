@@ -1,0 +1,15 @@
+{
+  "name": "panel-economico",
+  "version": "1.0.0",
+  "description": "Panel Económico — panorámica global de bolsas, IBEX 35, índices, empresas, materias primas, divisas, tipos y cripto (datos Yahoo Finance, sin claves).",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check lib/market.js && node --check api/quotes.js && node --check api/chart.js && node --check api/search.js && node --check api/health.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
